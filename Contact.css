@@ -1,0 +1,115 @@
+/* General page styling */
+.body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fafafa;
+    color: #333;
+}
+
+/* Main heading */
+.main-heading {
+    text-align: center;
+    color: darkred;
+    margin: 20px 0;
+}
+
+/* Navigation bar */
+.navbar {
+    list-style: none;
+    margin: 0;
+    padding: 10px;
+    background: #333;
+    text-align: center;
+}
+
+.navbar li {
+    display: inline;
+    margin: 0 15px;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-link:hover {
+    color: orange;
+}
+
+/* Image and caption */
+.food-img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.caption {
+    text-align: center;
+    font-style: italic;
+    color: #555;
+}
+
+/* ---------- Contact Page ---------- */
+.sub-heading {
+    text-align: center;
+    color: darkgreen;
+    margin: 20px 0 10px;
+}
+
+.contact-form {
+    width: 60%;
+    margin: 0 auto;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: #fafafa;
+}
+
+.form-legend {
+    font-weight: bold;
+    color: darkred;
+    padding: 0 5px;
+}
+
+.form-group {
+    margin: 15px 0;
+}
+
+.form-input,
+.form-textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.form-buttons {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.btn {
+    background: darkred;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: brown;
+}
+
+/* Address */
+.address {
+    text-align: center;
+    margin: 20px 0;
+    font-style: normal;
+    color: #444;
+}

@@ -1,0 +1,113 @@
+/* General page styling */
+.body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fafafa;
+    color: #333;
+}
+
+/* Main heading */
+.main-heading {
+    text-align: center;
+    color: darkred;
+    margin: 20px 0;
+}
+
+/* Navigation bar */
+.navbar {
+    list-style: none;
+    margin: 0;
+    padding: 10px;
+    background: #333;
+    text-align: center;
+}
+
+.navbar li {
+    display: inline;
+    margin: 0 15px;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-link:hover {
+    color: orange;
+}
+
+/* Image and caption */
+.food-img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.caption {
+    text-align: center;
+    font-style: italic;
+    color: #555;
+}
+
+/* Section headings */
+.sub-heading {
+    text-align: center;
+    color: darkred;
+    margin-top: 20px;
+}
+
+/* About text */
+.about-text {
+    text-align: center;
+    margin: 5px 20px;
+}
+
+/* Trivia box */
+.trivia {
+    background: #ffecec;
+    border: 2px solid darkred;
+    padding: 10px;
+    margin: 20px;
+    border-radius: 5px;
+}
+
+.trivia-summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Table styling */
+.menu-table {
+    border-collapse: collapse;
+    margin: 20px auto;
+    width: 70%;
+    background: white;
+}
+
+.menu-table th,
+.menu-table td {
+    border: 1px solid #333;
+    padding: 10px;
+    text-align: center;
+}
+
+.menu-table th {
+    background: darkred;
+    color: white;
+}
+
+/* Back to top link */
+.back-top {
+    display: block;
+    text-align: center;
+    margin: 20px 0;
+    color: darkred;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-top:hover {
+    text-decoration: underline;
+}
